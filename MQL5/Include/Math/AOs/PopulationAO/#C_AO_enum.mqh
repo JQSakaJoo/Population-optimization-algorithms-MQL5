@@ -12,6 +12,7 @@
 #include "AO_(P_O)ES_Evolution_Strategies.mqh"
 #include "AO_BMO_BirdMatingOptimizer .mqh"
 #include "AO_CTA_CometTailAlgorithm.mqh"
+#include "AO_GEPm_GeneExpressionProgramming.mqh"
 #include "AO_TETA_TimeEvolutionTravelAlgorithm.mqh"
 #include "AO_SDSm_StochasticDiffusionSearch.mqh"
 #include "AO_COA_CoyoteOptimizationAlgorithm.mqh"
@@ -159,6 +160,7 @@ enum E_AO
   AO_P_O_ES,     //(P+O)ES  (Evolution Strategies)
   AO_BMO,        //BMO      (Bird Mating Optimizer)
   AO_CTA,        //CTA      (Comet Tail Algorithm, joo)
+  AO_GEPm,       //GEPm     (Gene Expression Programming M)
   AO_TETA,       //TETA     (Time Evolution Travel Algorithm, joo)
   AO_SDSm,       //SDSm     (Stochastic Diffusion Search, M)
   AO_COA_Coyote, //COA      (Coyote Optimization Algorithm)
@@ -307,6 +309,7 @@ C_AO *SelectAO (E_AO a)
     case  AO_P_O_ES : ao = new C_AO_P_O_ES (); return (GetPointer (ao));
     case  AO_BMO    : ao = new C_AO_BMO    (); return (GetPointer (ao));
     case  AO_CTA    : ao = new C_AO_CTA    (); return (GetPointer (ao));
+    case  AO_GEPm   : ao = new C_AO_GEPm   (); return (GetPointer (ao));
     case  AO_TETA   : ao = new C_AO_TETA   (); return (GetPointer (ao));
     case  AO_SDSm   : ao = new C_AO_SDSm   (); return (GetPointer (ao));
     case  AO_COA_Coyote : ao = new C_AO_COA_Coyote (); return (GetPointer (ao));

@@ -1,7 +1,7 @@
 //+------------------------------------------------------------------+
-//|                                                      ProjectName |
-//|                                      Copyright 2020, CompanyName |
-//|                                       http://www.companyname.net |
+//|                                                         C_AO_BLA |
+//|                                  Copyright 2007-2026, Andrey Dik |
+//|                                https://www.mql5.com/ru/users/joo |
 //+------------------------------------------------------------------+
 #include "#C_AO.mqh"
 
