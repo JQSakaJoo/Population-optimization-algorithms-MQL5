@@ -6,6 +6,7 @@
 
 #include "#C_AO.mqh"
 
+#include "AO_SLA_SongbirdLearningAlgorithm.mqh"
 #include "AO_ANS_AcrossNeighbourhoodSearch.mqh"
 #include "AO_CLA_CodeLockAlgorithm.mqh"
 #include "AO_AMOm_AnimalMigrationOptimization.mqh"
@@ -154,6 +155,7 @@
 enum E_AO
 {
   NONE_AO,
+  AO_SLA,        //SLA      (Songbird Learning Algorithm, joo)
   AO_ANS,        //ANS      (Across Neighbourhood Search)
   AO_CLA,        //CLA      (Code Lock Algorithm, joo)
   AO_AMOm,       //AMOm     (Animal Migration Optimization, M)
@@ -303,6 +305,7 @@ C_AO *SelectAO (E_AO a)
   C_AO *ao;
   switch (a)
   {
+    case  AO_SLA    : ao = new C_AO_SLA    (); return (GetPointer (ao));
     case  AO_ANS    : ao = new C_AO_ANS    (); return (GetPointer (ao));
     case  AO_CLA    : ao = new C_AO_CLA    (); return (GetPointer (ao));
     case  AO_AMOm   : ao = new C_AO_AMOm   (); return (GetPointer (ao));
