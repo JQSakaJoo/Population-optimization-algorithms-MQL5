@@ -27,6 +27,7 @@
 #include "AO_OOAm_OspreyOptimizationAlgorithm.mqh"
 #include "AO_CCEm_CityCouncilsEvolution.mqh"
 #include "AO_FOA_ForestOptimizationAlgorithm.mqh"
+#include "AO_FOm_FertilizationOptimization.mqh"
 #include "AO_ACA_AndeanCondorAlgorithm.mqh"
 #include "AO_EOm_ExtremalOptimization.mqh"
 #include "AO_BBO_BiogeographyBasedOptimization.mqh"
@@ -176,6 +177,7 @@ enum E_AO
   AO_OOAm,       //OOAm     (Osprey Optimization Algorithm M)  
   AO_CCEm,       //CCEm     (City Councils Evolution M)
   AO_FOA,        //FOA      (Forest Optimization Algorithm) 
+  AO_FOm,        //FOm      (Fertilization Optimization M)      
   AO_ACA,        //ACA      (Andean Condor Algorithm)
   AO_EOm,        //EOm      (Extremal Optimization M)
   AO_BBO,        //BBO      (Biogeography Based Optimization)
@@ -326,6 +328,7 @@ C_AO *SelectAO (E_AO a)
     case  AO_OOAm   : ao = new C_AO_OOAm   (); return (GetPointer (ao));
     case  AO_CCEm   : ao = new C_AO_CCEm   (); return (GetPointer (ao));
     case  AO_FOA    : ao = new C_AO_FOA    (); return (GetPointer (ao));
+    case  AO_FOm    : ao = new C_AO_FOm    (); return (GetPointer (ao));
     case  AO_ACA    : ao = new C_AO_ACA    (); return (GetPointer (ao));
     case  AO_EOm    : ao = new C_AO_EOm    (); return (GetPointer (ao));
     case  AO_BBO    : ao = new C_AO_BBO    (); return (GetPointer (ao));
